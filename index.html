@@ -30,6 +30,11 @@
             }
         }
 
+        a {
+            color: var(--primary-color);
+            word-break: break-all;
+        }
+
         body {
             font-family: 'Inter', 'Noto Serif TC', sans-serif;
             background-color: var(--bg-color);
@@ -144,35 +149,58 @@
 
         <main>
             <h1>隱私權保護政策與使用者條款</h1>
-            <p>歡迎您使用 <strong>課表相機</strong>（Google Play 套件名稱：com.wlinny.aci2，以下簡稱「本服務」）。為保護您的個人資料隱私與開發者權益，在您開始使用本服務之前，請詳細閱讀以下隱私權保護政策與使用者服務條款：</p>
+            <p>歡迎您使用 <strong>課表相機</strong>（Google Play 套件名稱：com.wlinny.aci2，以下簡稱「本服務」），本服務由 <strong>烏林工作室</strong>（以下簡稱「我們」）開發與營運。在您開始使用本服務之前，請詳細閱讀以下隱私權保護政策與使用者服務條款。</p>
+            <p>最後更新日期：2026 年 11 月 29 日</p>
 
             <div class="highlight-box">
-                <strong>【核心政策聲明】</strong><br>
-                本服務致力於保護您的資料隱私。所有收集之照片與黑板筆記資料僅用於為您提供 AI 生成摘要、總結與課程整理服務，絕不用於廣告投放，亦不會出售給任何第三方。
+                <strong>【重點摘要】</strong><br>
+                您拍攝的黑板照片與筆記<strong>只儲存在您的手機上，不會上傳到我們的伺服器</strong>。我們只保存 Google 登入所需的最少資料（Email 與名稱），您可以隨時在 App 內永久刪除帳號。本服務會顯示 Google AdMob 廣告。
             </div>
 
-            <h2>一、 我們收集與處理的資料</h2>
+            <h2>一、我們收集與處理的資料</h2>
             <ul>
-                <li><strong>相機與媒體庫存取權限：</strong>本服務需要存取您的相機以拍攝黑板照片，並需要讀寫媒體庫權限以將整理後的光學校正影像安全存儲於您手機的 Pictures/BlackboardCam 目錄。</li>
-                <li><strong>Google 帳號資訊：</strong>為了提供您每日免費的分析額度與安全同步服務，本服務使用 Firebase Authentication 進行 Google 帳號登入，我們會儲存您的 Email 地址與公開名稱。</li>
-                <li><strong>API 金鑰與提示詞設定：</strong>如果您配置了個人 Gemini API 金鑰或自訂提示詞，這些敏感資訊均經過安全加密技術處理，確保您的密鑰安全不外洩。</li>
+                <li><strong>Google 帳號資訊：</strong>本服務使用 Google 登入（Firebase Authentication）。我們會在雲端（Google Firebase）儲存您的 Email 地址、顯示名稱，以及您同意本政策的時間紀錄，用途僅限於帳號登入與管理。</li>
+                <li><strong>相機與照片：</strong>本服務需要相機權限以拍攝黑板照片。照片、裁切後的影像與您輸入的筆記均儲存在您手機的 App 專屬儲存空間；當您選擇匯出時，影像會存入手機相簿的 Pictures/BlackboardCam 目錄。這些內容不會傳送給我們。</li>
+                <li><strong>課表與設定：</strong>您的課表、語言與主題等設定僅儲存在您的手機上。</li>
+                <li><strong>通知：</strong>本服務可能請求通知權限，用於顯示 App 本身的狀態提示。</li>
             </ul>
 
-            <h2>二、 資料如何被使用與傳輸</h2>
-            <p>當您點選「生成 AI 筆記」時，本服務會透過安全加密（HTTPS）管道，將黑板照片中的零碎重點文字或影像區塊傳輸至 <strong>Google Gemini API</strong> 進行概念整理與筆記摘要生成。本服務不會常設性地在雲端伺服器備份或保留您的原始黑板相片檔案，所有實體檔案均妥善保存在您的本機裝置中。</p>
-
-            <h2>三、 AI 服務免責聲明</h2>
-            <p>本服務使用 Google 最新的 Gemini 視覺與語言大模型來解析黑板內容。請注意：</p>
+            <h2>二、廣告</h2>
+            <p>本服務透過 <strong>Google AdMob</strong> 顯示橫幅廣告。為了提供及衡量廣告，Google 可能會收集您的裝置廣告 ID（Advertising ID）、IP 位址、裝置與使用資訊等，其處理方式依照 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google 的合作夥伴網站隱私權說明</a>。</p>
             <ul>
-                <li>AI 所生成之所有內容（包含但不限於公式推導、概念解釋、文字摘要等）皆為自動生成，<strong>僅供學習參考之用</strong>。</li>
-                <li>開發團隊無法保證 AI 產出內容之 100% 準確性與真實性。使用者應自行核對與評估其內容。因信賴 AI 產出內容而導致之任何損失，本 App 及其開發團隊不承擔任何法律與賠償責任。</li>
+                <li>若您位於歐洲經濟區（EEA）、英國或瑞士，本服務會先透過 Google 的同意訊息詢問您的意願；您可隨時在 App 的「設定 &gt; 廣告隱私設定」中變更選擇。</li>
+                <li>您也可以在 Android 系統的「設定 &gt; Google &gt; 廣告」中重設或刪除廣告 ID。</li>
+                <li>我們不會將您的照片、筆記或課表用於廣告，也不會出售任何個人資料。</li>
             </ul>
 
-            <h2>四、 訂閱與免費額度規範</h2>
-            <p>本服務提供之每日免費額度（如每日 5 次筆記分析與 2 次學期總結）屬於免費贈送性質。開發團隊有權隨時因應 API 維護成本或營運策略，調整免費額度、重置規則或資費方案。</p>
+            <h2>三、第三方服務</h2>
+            <p>本服務使用以下 Google 服務，其資料處理適用各自的隱私權政策：Firebase Authentication、Cloud Firestore、Cloud Functions（帳號與同意紀錄），以及 Google AdMob（廣告）。本服務目前<strong>不使用任何 AI 或雲端影像辨識服務</strong>處理您的照片。</p>
 
-            <h2>五、 用戶刪除資料權益</h2>
-            <p>您有權隨時在 App 中登出您的帳號。若您希望完全刪除您的註冊資料（如登入 Email 等雲端帳戶資訊），可以聯絡我們的開發團隊，我們將在收到請求後 3 個工作天內為您完成雲端資料清除。</p>
+            <h2>四、資料保存與安全</h2>
+            <p>雲端資料以 Google Firebase 的加密傳輸（HTTPS）與存取控制保護，每位使用者只能讀取自己的資料。我們會在您的帳號存續期間保存上述帳號資料；刪除帳號後即一併刪除。</p>
+
+            <h2>五、刪除帳號與資料</h2>
+            <ul>
+                <li><strong>在 App 內刪除：</strong>開啟「設定 &gt; 帳戶設定 &gt; 永久刪除帳號」，即可立即刪除您的帳號，以及雲端上的 Email、名稱與同意紀錄。</li>
+                <li><strong>無法使用 App 時：</strong>請以您註冊的 Google 帳號寄信至 <a href="mailto:wlinny1111@wlinny.com?subject=%E8%AA%B2%E8%A1%A8%E7%9B%B8%E6%A9%9F%20%E5%88%AA%E9%99%A4%E5%B8%B3%E8%99%9F%E7%94%B3%E8%AB%8B">wlinny1111@wlinny.com</a>，主旨註明「課表相機 刪除帳號申請」，我們會在收到後 7 個工作天內完成刪除並回覆您。</li>
+                <li><strong>手機上的照片與筆記：</strong>由於這些內容只存在您的手機上，解除安裝 App 即會清除 App 專屬儲存空間中的資料；已匯出至相簿的影像可由您自行刪除。</li>
+            </ul>
+
+            <h2>六、兒童隱私</h2>
+            <p>本服務並非專為 13 歲以下兒童設計，我們不會在知情的情況下收集兒童的個人資料。</p>
+
+            <h2>七、使用者條款</h2>
+            <ul>
+                <li>您拍攝與記錄的內容由您自行負責，請勿拍攝或散布侵害他人隱私、著作權或其他權利的內容。</li>
+                <li>本服務以「現況」提供，我們會盡力維持正常運作，但不保證服務不中斷或完全無錯誤；因使用本服務所生之資料遺失，請您自行備份重要內容。</li>
+                <li>在法律允許的範圍內，我們對因使用或無法使用本服務所造成的間接損失不負賠償責任。</li>
+                <li>我們可能因應法規或功能調整更新本政策與條款，更新後會公布於本頁並更新「最後更新日期」；重大變更將於 App 內通知。</li>
+                <li>本條款以中華民國（台灣）法律為準據法。</li>
+            </ul>
+
+            <h2>八、聯絡我們</h2>
+            <p>如對本政策或您的資料有任何疑問，請聯絡：<br>
+            烏林工作室　Email：<a href="mailto:wlinny1111@wlinny.com">wlinny1111@wlinny.com</a></p>
         </main>
 
         <footer>
