@@ -27,7 +27,7 @@
   <p class="sub">生效日期：2026 年 12 月 12 日　｜　開發者：烏林工作室</p>
 
   <div class="note">
-    簡單說：畫面補償的所有運算都在你的手機上完成，感測器資料和螢幕內容不會離開手機。本 App 免費提供，靠 Google AdMob 廣告維持；廣告服務會依 Google 的政策處理部分裝置資料（詳見第 3 節）。我們也使用 Google Firebase Analytics 與 Meta 應用程式事件衡量推廣廣告的成效，只記錄安裝、開啟等少數事件，不含任何感測器資料或螢幕內容（詳見第 4 節）。
+    簡單說：畫面補償的所有運算都在你的手機上完成，感測器資料和螢幕內容不會離開手機。本 App 可免費試用 30 天，之後透過 Google Play 一次買斷即可繼續使用；試用期間主畫面有 Google AdMob 廣告，廣告服務會依 Google 的政策處理部分裝置資料（詳見第 3 節）。付款由 Google Play 處理，我們拿不到你的付款資料（詳見第 4 節）。我們也使用 Google Firebase Analytics 與 Meta 應用程式事件衡量推廣廣告的成效，只記錄安裝、開啟等少數事件，不含任何感測器資料或螢幕內容（詳見第 4 節）。
   </div>
 
   <h2>1. 這個 App 做什麼</h2>
@@ -43,7 +43,7 @@
   </ul>
 
   <h2>3. 廣告（Google AdMob）</h2>
-  <p>本 App 在主畫面顯示由 Google AdMob 提供的橫幅廣告。為了顯示和衡量廣告，AdMob SDK 可能會收集並傳送以下資料給 Google：</p>
+  <p>試用期間，本 App 在主畫面顯示由 Google AdMob 提供的橫幅廣告（買斷後不再顯示）。為了顯示和衡量廣告，AdMob SDK 可能會收集並傳送以下資料給 Google：</p>
   <ul>
     <li>裝置的廣告 ID（Android Advertising ID）與其他裝置識別碼</li>
     <li>IP 位址，以及由 IP 推估的大概位置（不使用 GPS 精確位置）</li>
@@ -57,8 +57,10 @@
   <p>我們在 Facebook、Instagram 與 Google 刊登本 App 的推廣廣告。為了知道廣告是否真的帶來使用者，本 App 使用 <b>Google Firebase Analytics</b> 與 <b>Meta（Facebook）應用程式事件 SDK</b>，記錄以下事件：</p>
   <ul>
     <li>App 安裝與開啟；</li>
-    <li>在揭露頁按下同意、第一次開啟無障礙服務、第一次啟動畫面補償（每支手機各記錄一次，只記錄「發生了」，不帶任何數值）。</li>
+    <li>在揭露頁按下同意、第一次開啟無障礙服務、第一次啟動畫面補償（每支手機各記錄一次，只記錄「發生了」，不帶任何數值）；</li>
+    <li>買斷成功（購買事件，只包含金額與幣別）。</li>
   </ul>
+  <p>買斷的付款完全由 Google Play 處理。我們只會從 Google Play 得知「這支手機的 Google 帳戶已買斷」以便解鎖功能，<b>拿不到</b>你的信用卡、帳戶或其他付款資料。</p>
   <p>這些事件會連同裝置廣告 ID、裝置型號、系統版本與大略地區等資訊傳送給 Google 與 Meta，用於廣告成效統計與最佳化，處理方式依照 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a> 與 <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">Meta 隱私政策</a>。<b>無障礙服務不會呼叫這兩個 SDK</b>，螢幕內容、你使用的 App、感測器與校正資料一律不會傳送給 Google 或 Meta。你可以在手機的「設定 → Google → 廣告」刪除廣告 ID 以限制這類衡量。</p>
   <p>位於歐洲經濟區、英國與瑞士的使用者：本 App 不會將任何事件傳送給 Meta；Google Firebase Analytics 會依你在 App 同意畫面中的選擇處理，你可以在說明頁的「廣告隱私設定」隨時變更。</p>
 
